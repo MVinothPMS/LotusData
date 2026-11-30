@@ -1,0 +1,14 @@
+Date(dd/MM/yyyy),Time(HH:mm:ss),Event(Text),Data/Comment(Text),Duration
+30/11/2026,16:15:51,Patient Name,sss,--
+30/11/2026,16:15:51,Mode,TBCC,--
+--,--,Baby Require Resuscitation:,Yes,--
+30/11/2026,16:13:11,Oxytocin Prophylaxis,--,0 m 0 s
+30/11/2026,16:13:16,Time of Birth,--,0 m 5 s
+30/11/2026,16:13:32,summa,--,0 m 16 s
+30/11/2026,16:14:03,Time of Cord Clamping,--,0 m 30 s
+30/11/2026,16:14:14,Beginning of Resuscitation,--,0 m 0 s
+30/11/2026,16:14:21,Placental Delivery by Cord Clamping,--,0 m 6 s
+30/11/2026,16:14:24,End of Resuscitation,--,0 m 3 s
+30/11/2026,16:14:28,Establish Normal Respiration,--,0 m 3 s
+--,--,Duration of Resuscitation,--,10s
+--,--,Total Duration,--,1m 12s
