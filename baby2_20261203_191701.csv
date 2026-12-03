@@ -1,0 +1,13 @@
+Date(dd/MM/yyyy),Time(HH:mm:ss),Event(Text),Data/Comment(Text),Duration
+03/12/2026,19:17:01,Patient Name,baby2,--
+03/12/2026,19:17:01,Mode,PCC,--
+--,--,Baby Require Resuscitation:,No,--
+03/12/2026,19:16:27,Time of Birth,--,
+03/12/2026,19:16:39,Establish Normal Breathing,--,0 m 0 s
+03/12/2026,19:16:42,Establish Skin to Skin Contact,--,0 m 3 s
+03/12/2026,19:16:45,Placental Delivery by Cord Clamping,--,0 m 2 s
+03/12/2026,19:16:47,Cord Clamping,--,0 m 1 s
+03/12/2026,19:16:50,Oxytocin Prophylaxis,--,0 m 2 s
+03/12/2026,19:16:56,End of Skin to Skin Contact,--,0 m 6 s
+--,--,Duration of Skin to Skin Contact,--,14s
+--,--,Total Duration,--,29s
